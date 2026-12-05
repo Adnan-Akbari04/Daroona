@@ -228,6 +228,20 @@ Thanks to Boroshor, PaddleOCR, Ollama, the Gemma 3 Persian model community, Lang
 
 Third-party data and model weights are subject to their respective terms and licenses. The source code's license does not grant rights to redistribute those assets.
 
+## 📬 Contact
+
+**Developer:** Adnan Akbari
+
+- **Email:** [adnanakbari@outlook.com](mailto:adnanakbari@outlook.com)
+- **GitHub:** [Adnan-Akbari04](https://github.com/Adnan-Akbari04)
+- **LinkedIn:** [Adnan Akbari](https://www.linkedin.com/in/adnan-akbari/)
+
+Feel free to reach out for feedback, collaboration, or questions about Daroona.
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
+
 ---
 
 **Daroona — making medication information more accessible in Persian.**
